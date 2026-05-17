@@ -17,7 +17,7 @@ portfolio.
 
 | CLI | Source library | Service | Status | License |
 |---|---|---|---|---|
-| [gemini-banana](./gemini-banana/) | [HanaokaYuzu/Gemini-API](https://github.com/HanaokaYuzu/Gemini-API) | Gemini web app (image generation) | in-progress | AGPL-3.0 |
+| [gemini-banana](./gemini-banana/) | [HanaokaYuzu/Gemini-API](https://github.com/HanaokaYuzu/Gemini-API) | Gemini web (chat ✅, image gen ⚠️ upstream-blocked) | v0.1.0 | AGPL-3.0 |
 
 ## How each entry works
 

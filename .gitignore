@@ -34,3 +34,4 @@ env/
 # OS / tool noise
 .cache/
 node_modules/
+docs/philip/
